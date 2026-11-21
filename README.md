@@ -9,11 +9,11 @@ Currently Working On:
 
 Tech Stack:
 
-Languages: Python, SQL, Scala
+Languages: Python, SQL, Scala, Cypher
 
 Platforms: Snowflake, Databricks, AWS, Apache Iceberg
 
-Tools: Airflow, Spark, Kafka, dbt
+Tools: Airflow, Spark, Kafka, dbt. Neo4j
 
 
 Connect With Me:
