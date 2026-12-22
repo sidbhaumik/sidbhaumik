@@ -1,25 +1,28 @@
-Engineering Manager & Data Platform Architect with 17+ years building large-scale data systems in financial services. 
-Currently leading post-merger data integration at Capital One. Passionate about Lakehouse architecture, cloud-native pipelines, and growing engineering teams.
+### Data platform leader building tools that make warehouse migrations provable
 
-Currently Working On:
+I'm an engineering manager and data platform architect with 17+ years in financial services,
+currently leading post-merger data integration at Capital One. In my own time, I build
+open-source tools for the hard parts of a migration: finding the right source, moving the
+data, and proving nothing changed.
 
-1. Exploring Apache Iceberg table format optimizations.
-2. Building a metadata-driven ingestion framework demo.
-3. Studying agentic AI workflows for data pipeline automation.
+[Portfolio](https://sidbhaumik.github.io/) · [LinkedIn](https://www.linkedin.com/in/siddbhaumik/)
 
-Tech Stack:
+#### Data migration toolkit
 
-Languages: Python, SQL, Scala, Cypher
+| Project | What it does |
+|---|---|
+| [**Schema Compass**](https://github.com/sidbhaumik/schema-compass-ai) | Finds the source column for each target field, with a confidence score and evidence |
+| [**lakefreight**](https://github.com/sidbhaumik/lakefreight) | Moves Snowflake tables to open lakehouse files on S3 and reconciles every chunk · [PyPI](https://pypi.org/project/lakefreight/) |
+| [**Parity**](https://github.com/sidbhaumik/parity-migration-agent) | Migrates T-SQL stored procedures to dbt and checks each one with a row-by-row data diff |
 
-Platforms: Snowflake, Databricks, AWS, Apache Iceberg
+#### Also building
 
-Tools: Airflow, Spark, Kafka, dbt. Neo4j
+[**ReelFoundry**](https://github.com/sidbhaumik/reelfoundry): a multi-agent video pipeline with human approval gates and a budget guard.
 
+#### Core stack
 
-Connect With Me:
+**Platforms:** Snowflake, Databricks, AWS, Apache Iceberg<br>
+**Data:** Spark, Kafka, Airflow, dbt, Neo4j<br>
+**Languages:** Python, SQL, Scala, Cypher
 
-LinkedIn URL: https://www.linkedin.com/in/siddbhaumik/
-<!---
-sidbhaumik/sidbhaumik is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<sub>Personal projects; views are my own and not my employer's.</sub>
