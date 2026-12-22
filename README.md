@@ -18,7 +18,7 @@ Tools: Airflow, Spark, Kafka, dbt. Neo4j
 
 Connect With Me:
 
-LinkedIn URL: https://www.linkedin.com/in/siddhartha-bhaumik-98a28019/
+LinkedIn URL: https://www.linkedin.com/in/siddbhaumik/
 <!---
 sidbhaumik/sidbhaumik is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
