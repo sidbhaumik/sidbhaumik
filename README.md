@@ -1,9 +1,9 @@
-### Data platform leader building tools that make warehouse migrations provable
+### Data platform leader building tools that prove data is right
 
 I'm an engineering manager and data platform architect with 17+ years in financial services,
 currently leading post-merger data integration at Capital One. In my own time, I build
-open-source tools for the hard parts of a migration: finding the right source, moving the
-data, and proving nothing changed.
+open-source tools that show where data came from, whether it arrived intact, and why a
+decision changed.
 
 [Portfolio](https://sidbhaumik.github.io/) · [LinkedIn](https://www.linkedin.com/in/siddbhaumik/)
 
