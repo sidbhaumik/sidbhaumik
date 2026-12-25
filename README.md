@@ -17,7 +17,7 @@ decision changed.
 
 #### Also building
 
-- [**PostingTrail**](https://github.com/sidbhaumik/postingtrail): investigates unmatched card payments on Databricks, updates decisions when late data arrives, and keeps every earlier one. Synthetic data, runs offline · [1-minute video](https://github.com/sidbhaumik/postingtrail/blob/main/docs/product/demo.mp4)
+- [**PostingTrail**](https://github.com/sidbhaumik/postingtrail): investigates unmatched card payments on Databricks, updates decisions when late data arrives, and keeps every earlier one. Synthetic data, runs offline · [1-minute video](https://sidbhaumik.github.io/postingtrail/)
 - [**ReelFoundry**](https://github.com/sidbhaumik/reelfoundry): a multi-agent video pipeline with human approval gates and a budget guard.
 
 #### Core stack
